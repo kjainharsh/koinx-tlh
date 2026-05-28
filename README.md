@@ -3,10 +3,11 @@
 A responsive React application for tax loss harvesting built for the KoinX Frontend Intern Assignment.
 
 ## Live Demo
-[View Live](YOUR_VERCEL_LINK_HERE)
+[View Live](https://koinx-tlh-nu.vercel.app/)
 
 ## Screenshots
-![App Screenshot](./screenshots/appImage_1.png) (./screenshots/appImage_2.png)
+![App Screenshot](./screenshots/appImage_1.png)
+![App Screenshot](./screenshots/appImage_2.png)
 
 ## Tech Stack
 - React + Vite
